@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Geometric Pattern Short-Sleeve Button-Up Shirt - Velzorix</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff;color:#0F1111;line-height:1.5}
+    .header{background:#131921;padding:10px 12px;color:#fff;font-weight:900;position:sticky;top:0;z-index:100}
+    .header a{color:#fff;text-decoration:none;font-size:1.4rem;letter-spacing:-1px}
+    .header .x{color:#00E5FF}
+    .container{max-width:1200px;margin:0 auto;padding:16px;display:grid;grid-template-columns:45% 35% 20%;gap:20px}
+    .back{color:#007185;text-decoration:none;font-size:.85rem;margin-bottom:12px;display:block;grid-column:1/-1}
+    img{width:100%;max-width:450px}
+    .title{font-size:1.5rem;font-weight:400;line-height:1.3;margin:0 0 8px 0}
+    .brand{color:#007185;font-size:.9rem;margin:0 0 8px 0}
+    .rating{color:#007185;font-size:.85rem;margin:0 0 12px 0;border-bottom:1px solid #ddd;padding-bottom:12px}
+    .rating .stars{color:#FFA41C}
+    .price-box{margin-bottom:12px}
+    .price{font-size:1.8rem;font-weight:400;margin:0}
+    .price .currency{font-size:.8rem;vertical-align:top}
+    .shipping{color:#C7511F;font-size:.9rem;font-weight:700;margin:8px 0}
+    .stock{color:#007600;font-size:1.1rem;font-weight:700;margin:12px 0}
+    .qty{margin:16px 0}
+    .qty label{font-size:.9rem;font-weight:700;display:block;margin-bottom:6px}
+    .qty select{padding:8px;border:1px solid #D5D9D9;border-radius:8px;background:#F0F2F2;width:100%}
+    .size{margin:16px 0}
+    .size label{font-size:.9rem;font-weight:700;display:block;margin-bottom:6px}
+    .size-btns{display:flex;gap:8px;flex-wrap:wrap}
+    .size-btn{border:1px solid #D5D9D9;padding:8px 12px;border-radius:8px;font-size:.85rem;background:#fff;cursor:pointer}
+    .size-btn.active{border:2px solid #00E5FF;font-weight:700}
+    .buybox{border:1px solid #D5D9D9;border-radius:8px;padding:16px}
+    .order{background:#FFD814;border:1px solid #FCD200;padding:10px;text-decoration:none;text-align:center;font-weight:500;border-radius:20px;display:block;color:#0F1111;margin-bottom:8px}
+    .order:hover{background:#F7CA00}
+    .whatsapp{background:#00E5FF;border:1px solid #00D5EF;color:#000}
+    .whatsapp:hover{background:#00D5EF}
+    .secure{font-size:.8rem;color:#007185;text-align:center;margin-top:12px}
+    .details h3{font-size:1.1rem;margin:24px 0 12px 0;padding-top:16px;border-top:1px solid #ddd}
+    .specs{width:100%;border-collapse:collapse;font-size:.9rem;margin:16px 0}
+    .specs td{padding:8px;border-bottom:1px solid #ddd}
+    .specs td:first-child{font-weight:700;width:40%}
+    ul{margin:0 0 16px 18px;font-size:.9rem}
+    li{margin-bottom:6px}
+    .reviews{grid-column:1/-1;border-top:1px solid #ddd;padding-top:24px;margin-top:24px}
+    .review{border-bottom:1px solid #ddd;padding:16px 0}
+    .review .stars{color:#FFA41C;font-size:.9rem}
+    .review .name{font-weight:700;font-size:.85rem;margin:4px 0}
+    .review .date{color:#565959;font-size:.8rem}
+    .review .text{font-size:.9rem;margin-top:8px}
+    @media(max-width:900px){.container{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="header">
+    <a href="index.html">VELZORI<span class="x">X</span></a>
+  </div>
+  
+  <div class="container">
+    <a href="index.html" class="back">← Back to results</a>
+    
+    <div>
+      <img id="mainImg" src="shirt-pattern.jpg" alt="Geometric Pattern Button-Up Shirt">
+    </div>
+    
+    <div class="details">
+      <h1 class="title">Geometric Pattern Short-Sleeve Button-Up Shirt - Teal/Navy</h1>
+      <p class="brand">Brand: Velzorix Streetwear</p>
+      <p class="rating"><span class="stars">★★★★☆</span> 4.5 out of 5 stars 19 ratings</p>
+      
+      <div class="price-box">
+        <div class="price"><span class="currency">UGX</span> 75,000</div>
+        <div class="shipping">FREE delivery 2-3 days to Kampala</div>
+      </div>
+      
+      <div class="size">
+        <label>Size: <span id="sizeName">M</span></label>
+        <div class="size-btns">
+          <button class="size-btn" onclick="selectSize('S')">S</button>
+          <button class="size-btn active" onclick="selectSize('M')">M</button>
+          <button class="size-btn" onclick="selectSize('L')">L</button>
+          <button class="size-btn" onclick="selectSize('XL')">XL</button>
+        </div>
+      </div>
+      
+      <h3>About this item</h3>
+      <ul>
+        <li><b>All-over geometric print</b> - Teal/navy colorway. Unique pattern.</li>
+        <li><b>Lightweight rayon blend</b> - Breathable. Perfect for UG heat.</li>
+        <li><b>Relaxed camp collar</b> - Summer streetwear essential.</li>
+        <li><b>Button-down front</b> - Wear open over tee or buttoned up.</li>
+        <li><b>Wrinkle-resistant</b> - Easy care. Machine wash.</li>
+      </ul>
+      
+      <h3>Product Specifications</h3>
+      <table class="specs">
+        <tr><td>Material</td><td>70% Rayon, 30% Polyester</td></tr>
+        <tr><td>Fit</td><td>Relaxed</td></tr>
+        <tr><td>Collar</td><td>Camp Collar</td></tr>
+        <tr><td>Care</td><td>Machine wash cold, hang dry</td></tr>
+        <tr><td>Sleeve</td><td>Short Sleeve</td></tr>
+      </table>
+    </div>
+    
+    <div>
+      <div class="buybox">
+        <div class="price"><span class="currency">UGX</span> 75,000</div>
+        <div class="shipping">FREE delivery 2-3 days</div>
+        <div class="stock">In Stock</div>
+        
+        <div class="qty">
+          <label>Quantity:</label>
+          <select id="qty">
+            <option>1</option><option>2</option><option>3</option><option>4</option>
+          </select>
+        </div>
+        
+        <a class="order whatsapp" id="waLink" href="https://wa.me/256778003397?text=Hi%20Velzorix%2C%20I%20want%20to%20order%3A%0AProduct%3A%20Geometric%20Pattern%20Shirt%0ASize%3A%20M%0AQuantity%3A%201%0APrice%3A%20UGX%2075,000%0ALocation%3A%20">Order on WhatsApp</a>
+        <div class="secure">🔒 Pay on Delivery. Secure transaction.</div>
+      </div>
+    </div>
+    
+    <div class="reviews">
+      <h3>Customer reviews</h3>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <div class="name">James B.</div>
+        <div class="date">Verified Purchase · Kampala</div>
+        <div class="text">Perfect shirt for Kampala weather. Light and breezy. Pattern is unique. Getting compliments.</div>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★☆</div>
+        <div class="name">Rose A.</div>
+        <div class="date">Verified Purchase · Mukono</div>
+        <div class="text">Nice shirt. Material feels good quality. Runs slightly big but I like the oversized look anyway.</div>
+      </div>
+    </div>
+  </div>
+
+<script>
+let selectedSize = 'M';
+let qty = 1;
+const basePrice = 75000;
+
+document.getElementById('qty').addEventListener('change', function() {
+  qty = this.value;
+  updateLink();
+});
+
+function selectSize(size) {
+  selectedSize = size;
+  document.getElementById('sizeName').textContent = size;
+  document.querySelectorAll('.size-btn').forEach(btn => btn.classList.remove('active'));
+  event.target.classList.add('active');
+  updateLink();
+}
+
+function updateLink() {
+  const total = basePrice * qty;
+  const msg = `Hi Velzorix, I want to order:%0AProduct: Geometric Pattern Shirt%0ASize: ${selectedSize}%0AQuantity: ${qty}%0ATotal: UGX ${total.toLocaleString()}%0ALocation: `;
+  document.getElementById('waLink').href = `https://wa.me/256778003397?text=${msg}`;
+}
+</script>
+</body>
+</html>
